@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges</title>
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<style>
+    main{
+        /* width: 90%; */
+        /* grid-template-columns: repeat(1, 1fr);
+        display: flex; */
+        /* justify-content: center;
+        align-items: center; */
+
+    }
+</style>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Challenges
+        👉🏽<a href="https://colab.research.google.com/drive/1fJuGH_taCvrWTWlnwAxeP-i7vqtPb003?usp=sharing" target="_blank" class="button">Open Template</a>
+    </p>
+    <main>
+        <section id="activity2">
+            <h2>Challenge 1</h2>
+            <p>
+                You will build a Time Machine Simulator to explore the Past and Future. You write code that takes you to different years and shows exciting events from that era! 
+                <br><br>
+                Here are the things you need to do:
+                
+            </p>
+           <p>
+            <b>Step 1:</b> Create a class named <b>TimeMachine</b> to act as the main or parent class of the program.
+<br><br><b>Step 2:</b> Inside the TimeMachine class, define an __init__() method.
+ <br>In this method:
+           </p>
+           <ul style='font-size: 1.2rem'>
+            <li>Take one parameter for the <b>year</b>.</li>
+            <li>Create an attribute named year and assign it the value passed through the parameter.</li>
+           </ul>
+           <p>
+            <b>Step 3:</b> Inside the same TimeMachine class, define a method named travel().
+ <br>In this method:
+           </p>
+           <ul style='font-size: 1.2rem'>
+            <li>Return a message that tells which year the traveler is going to.</li>
+            <li>The message should include the value of the year attribute in the text.</li>
+           </ul>
+           <p>
+            <b>Step 4:</b> Create another class named <b>Past</b> that inherits from the TimeMachine class.
+<br><br><b>Step 5:</b> Inside the Past class, create a method named travel().
+ <br>In this method:
+           </p>
+           <ul style='font-size: 1.2rem'>
+            <li>First, call the travel() method from the parent class using super().</li>
+            <li>Store the returned message in a variable.</li>
+            <li>
+                Then, check the value of the year attribute using conditional statements:
+                <ul style='font-size: 1.2rem'>
+                    <li>If the year is <b>before 1500</b>, set an event message such as <i>“You are witnessing the construction of the Great Wall of China!”</i></li>
+                    <li>If the year is <b>between 1500 and 1800</b>, set an event message such as <i>“You are attending a Mozart concert in Vienna!”</i></li>
+                    <li>If the year is <b>after 1800</b>, set an event message such as <i>“You are exploring an early industrial revolution factory!”</i></li>
+                </ul>
+            </li>
+            <li>Finally, print both the parent message and the event message together in a single line.</li>
+           
+           </ul>
+           <p>
+            <b>Step 6:</b> Create another class named <b>Future</b> that also inherits from the TimeMachine class.
+<br><br><b>Step 7:</b> Inside the Future class, create a method named travel().
+ <br>In this method:
+           </p>
+           <ul style='font-size: 1.2rem'>
+            <li>Call the travel() method from the parent class using super() and store the message in a variable.</li>
+            <li>
+                Use conditional statements to determine what happens in different time periods:
+                <ul style='font-size: 1.2rem'>
+                    <li>If the year is <b>before 2500</b>, set an event message such as <i>“You are riding on a solar-powered spaceship!”</i></li>
+                    <li>If the year is <b>between 2500 and 3000</b>, set an event message such as <i>“You are meeting AI scientists who have created human-like robots!”</i></li>
+                    <li>If the year is <b>after 3000</b>, set an event message such as <i>“You are witnessing humans colonizing distant planets!”</i></li>
+                </ul>
+            </li>
+            <li>Print both the parent message and the event message together in a single output line.</li>
+           </ul>
+
+           <p>
+            <b>Step 8:</b> Create an object of the <b>Past</b> class and pass a specific year as an argument.
+<br><br><b>Step 9:</b> Create an object of the <b>Future</b> class and pass a specific year as an argument.
+
+<br><br><b>Step 10:</b> Call the travel() method using both objects to simulate traveling to the past and the future.
+           </p>
+            
+            <button class="show-answer-btn" id="show-answer-btn2">Show Code</button><br>
+            <img src="./images/2.png" class="answer-img" id="answer-img2" alt="Code example for transforming fruit names" style="max-width: 100%; display: none;">
+            <img src="./images/3.png" class="answer-img" id="answer-img3" alt="Code example for transforming fruit names" style="max-width: 100%; display: none;">
+        </section>
+        <section id="activity1">
+            <h2>Challenge 2</h2>
+            <p style="font-size: 1.2rem;">
+                You have been hired as a developer in a courier company. This company delivers packages using two modes:
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Express: Faster but more expensive.</li>
+                <li>Standard: Slower but cheaper.</li>
+            </ul>
+            <p style="font-size: 1.2rem;">
+                Your task is to create a system that calculates shipping fees and delivery times using inheritance.
+
+               <br><br>Here are the steps you need to follow:
+
+            </p>
+           <p>
+            <b>Step 1:</b>Create a class named <b>Package</b> that will handle basic parcel details and calculations.
+<br><br><b>Step 2:</b>Inside the Package class, define an __init__() method.
+           </p>
+           <ul style='font-size: 1.2rem'>
+            <li>Take parameters for <b>sender</b>, <b>recipient</b>, and <b>weight</b>.</li>
+            <li>Inside this method, create attributes named sender, recipient, and weight and assign them the values passed as parameters.</li>
+            <li>Also create an attribute named fee and set its initial value to 0.</li>
+           </ul>
+           <p>
+            <b>Step 3:</b>
+ Inside the Package class, define a method named calculate_shipping().
+           </p>
+           <ul style='font-size: 1.2rem'>
+            <li>This method should take one parameter called <b>rate.</b></li>
+            <li>Inside this method, multiply weight by rate and store the result in the fee attribute.</li>
+            <li>Print a message that displays the calculated shipping fee.</li>
+           </ul>
+           <p>
+            <b>Step 4:</b> Inside the Package class, create another method named delivery_time().
+           </p>
+           <ul style='font-size: 1.2rem'>
+            <li>This method should take one parameter called <b>days</b>.</li>
+            <li>Inside this method, print a message that shows in how many days the parcel will be delivered.</li>
+           </ul>
+           <p>
+            <b>Step 5:</b> Create a new class named <b>ExpressPackage</b> that inherits from the Package class.
+
+<br><br>
+<b>Step 6:</b> Inside the <b>ExpressPackage</b> class, define an __init__() method.
+           </p>
+           <ul style='font-size: 1.2rem'>
+            <li>Take the same parameters as the Package class: <b>sender</b>, <b>recipient</b>, and <b>weight</b>.</li>
+            <li>Inside this method, call the parent class __init__() using super() to initialize the shared attributes.</li>
+            <li>Then, create an additional attribute named rush_fee and set its value to 5.</li>
+           </ul>
+           <p>
+            <b>Step 7:</b> Inside the ExpressPackage class, override the calculate_shipping() method.
+           </p>
+            <ul style='font-size: 1.2rem'>
+                <li>Inside this method, first call the parent class calculate_shipping() method using super().</li>
+                <li>Then, create a variable total_fee that adds the parent’s fee and the rush_fee.</li>
+                <li>Print a message that includes the sender and recipient details.</li>
+                <li>Print another message showing the additional rush fee and the total shipping cost.</li>
+            </ul>
+            <p>
+              <b>Step 8:</b> Create another class named <b>StandardPackage</b> that inherits from the Package class.
+<br><br><b>Step 9:</b> Inside the StandardPackage class, override the calculate_shipping() method.  
+            </p>
+            <ul style='font-size: 1.2rem'>
+                <li>Inside this method, first print a message stating that it is standard shipping.</li>
+                <li>Then, call the parent class calculate_shipping() method using super().</li>
+            </ul>
+            <p>
+                <b>Step 10:</b> Create an object of the <b>ExpressPackage</b> class and pass values for <b>sender</b>, <b>recipient</b>, and <b>weight</b>.
+<br><br><b>Step 11:</b> Create an object of the <b>StandardPackage</b> class and pass values for <b>sender</b>, <b>recipient</b>, and <b>weight</b>.
+<br><br><b>Step 12:</b> Print a heading to indicate you are displaying details for the <b>Express Package</b>.
+            </p>
+            <ul style='font-size: 1.2rem'>
+                <li>Call the calculate_shipping() method for the express package and pass a shipping rate.</li>
+                <li>Call the delivery_time() method for the express package and pass the delivery duration in days.</li>
+                
+            </ul>
+            <p>
+                <b>Step 13:</b> Print a heading to indicate you are displaying details for the <b>Standard Package</b>.
+            </p>
+            <ul style='font-size: 1.2rem'>
+                <li>Call the calculate_shipping() method for the standard package and pass a shipping rate.</li>
+                <li>Call the delivery_time() method for the standard package and pass the delivery duration in days.</li>
+            </ul>
+            <button class="show-answer-btn" id="show-answer-btn1">Show Code</button>
+            <img src="./images/4.png" class="answer-img" id="answer-img1" alt="Student selection example" style="width: 100%; display: none;">
+            <br><img src="./images/5.png" class="answer-img" id="answer-img4" alt="Student selection example" style="width: 100%; display: none;">
+        </section>
+
+        <!-- <section id="activity3">
+            <h2>Challenge 2:</h2>
+            <p style="font-size: 1.2rem;">
+                Imagine you are working in an HR department, and you need to process and analyze employee data. Each employee has a name, age, department, and salary. Your task is to use comprehension to create filtered and transformed datasets based on specific requirements.
+            <br> <br>Tasks:
+            </p>
+            <ul style="text-align: left; font-size: 1.2rem;">
+                <li>Filter High Earners:<br>
+                    Create a list of employee names who earn more than 60,000 using list comprehension.
+                    </li>
+                <li>Group by Department:<br>
+                    Create a dictionary where the keys are department names, and the values are lists of employees' names in that department, using dictionary comprehension.
+                    </li>
+                <li>
+                    Eligible for Promotion:<br>
+                    Create a set of employee names who are older than 28 and work in the IT department using set comprehension.                     
+                </li>
+            </ul>
+           
+            <div style="background-color: #f8f8f8; padding: 0.3rem; border-radius: 5px; width: 100%; font-size: 1.2rem;padding-left: 5rem;">
+                employees = [<br>
+    {"name": "Hiroshi", "age": 25, "department": "HR", "salary": 50000},<br>
+    {"name": "Aarav", "age": 30, "department": "IT", "salary": 70000},<br>
+    {"name": "Claire", "age": 28, "department": "Finance", "salary": 60000},<br>
+    {"name": "Layla", "age": 22, "department": "HR", "salary": 40000},<br>
+    {"name": "Lucas", "age": 35, "department": "IT", "salary": 80000},<br>
+]
+
+            </div><br>
+            <button class="show-answer-btn" id="show-answer-btn3">Show Code</button>
+            <img src="./images/image25.png" class="answer-img" id="answer-img3" alt="Student selection example" style="width: 100%; display: none;">
+        </section> -->
+    
+        
+    </main>
+    
+    
+    
+    
+
+    <button class="goback" onclick="window.location.href='index.html'">Go Back</button>
+    <br>
+<!-- 
+    <script>
+     
+    document.getElementById('show-answer-btn1').addEventListener('click', function() {
+            var img = document.getElementById('answer-img1');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Code';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Code';
+            }
+        });
+    
+
+        document.getElementById('show-answer-btn2').addEventListener('click', function() {
+            var img = document.getElementById('answer-img2');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Code';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Code';
+            }
+        });
+    
+        document.getElementById('show-answer-btn3').addEventListener('click', function() {
+            var img = document.getElementById('answer-img4');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Code';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Code';
+            }
+        });
+
+    </script> -->
+    
+    <script>
+        document.getElementById('show-answer-btn2').addEventListener('click', function() {
+        var img1 = document.getElementById('answer-img2');
+        var img3 = document.getElementById('answer-img3');
+        
+        if (img1.style.display === 'none' || img1.style.display === '') {
+            img1.style.display = 'block';
+            img3.style.display = 'block'; // Show answer-img3 as well
+            this.textContent = 'Hide Answer';
+        } else {
+            img1.style.display = 'none';
+            img3.style.display = 'none'; // Hide answer-img3 as well
+            this.textContent = 'Show Answer';
+        }
+    });
+        document.getElementById('show-answer-btn1').addEventListener('click', function() {
+        var img1 = document.getElementById('answer-img1');
+        var img3 = document.getElementById('answer-img4');
+        
+        if (img1.style.display === 'none' || img1.style.display === '') {
+            img1.style.display = 'block';
+            img3.style.display = 'block'; // Show answer-img3 as well
+            this.textContent = 'Hide Answer';
+        } else {
+            img1.style.display = 'none';
+            img3.style.display = 'none'; // Hide answer-img3 as well
+            this.textContent = 'Show Answer';
+        }
+    });
+        // document.addEventListener('DOMContentLoaded', function () {
+        //     for (let i = 1; i <= 3; i++) {
+        //         const showAnswerBtn = document.getElementById('show-answer-btn' + i);
+        //         const img = document.getElementById('answer-img' + i);
+    
+        //         // Create the container div
+        //         const container = document.createElement('div');
+        //         container.classList.add('image-container');
+        //         img.parentNode.insertBefore(container, img);
+        //         container.appendChild(img);
+    
+        //         // Create the full-screen icon
+        //         const icon = document.createElement('span');
+        //         icon.classList.add('fullscreen-icon');
+        //         icon.innerHTML = '⛶';
+        //         icon.style.color = 'white'; 
+        //         icon.style.display = 'none'; // Initially hide the icon
+        //         container.appendChild(icon);
+    
+        //         // Event listener to show/hide image and icon
+        //         showAnswerBtn.addEventListener('click', function() {
+        //             if (img.style.display === 'none' || img.style.display === '') {
+        //                 img.style.display = 'block';
+        //                 icon.style.display = 'block'; // Show the icon when the image is displayed
+        //                 this.textContent = 'Hide Code';
+        //             } else {
+        //                 img.style.display = 'none';
+        //                 icon.style.display = 'none'; // Hide the icon when the image is hidden
+        //                 this.textContent = 'Show Code';
+        //             }
+        //         });
+    
+        //         // Add full-screen functionality
+        //         icon.addEventListener('click', function () {
+        //             openFullscreen(img.src);
+        //         });
+    
+        //         img.style.display = 'none'; // Initially hide the image
+        //     }
+        // });
+    
+
+        function openFullscreen(imageSrc) {
+    let fullScreenWindow = window.open("");
+    fullScreenWindow.document.write(`
+        <img src="${imageSrc}" style="display: block; max-width: 100%; max-height: 100vh; margin: auto;">
+    `);
+    fullScreenWindow.document.body.style.margin = "0";
+}
+    </script>
+</body>
+</html>
